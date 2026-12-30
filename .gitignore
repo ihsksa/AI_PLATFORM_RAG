@@ -1,0 +1,27 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Local secrets & environment files
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# Local data, raw downloads, SQLite databases, and FAISS indexes
+data/
+*.faiss
+*.faiss.tmp
+*.db
+*.db-wal
+*.db-shm
+
+# OS / editor artifacts
+.DS_Store
+.vscode/
+.idea/
