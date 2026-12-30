@@ -6,6 +6,16 @@ The application connects to your Google Drive with read-only OAuth 2.0 access, d
 
 ---
 
+## Demo Video
+
+A recorded **48-second live system demo** (`1280×720`, H.264 MP4) captured against the running local FastAPI server, Ollama (`nomic-embed-text` + `llama3.2:3b`), indexed Google Drive corpus, and `pytest -v` suite is included in the repository:
+
+- **[Watch `docs/demo.mp4`](docs/demo.mp4)**
+
+*(Includes live `GET /health`, deduplicated laptop-theft SOP retrieval, claim-verified password-policy source filtering, Tesseract OCR vendor agreement query, dual refund-policy preservation, deterministic exact-version extraction, prompt-injection defense, out-of-scope rejection, HTTP `400` validation, and `pytest -v` results.)*
+
+---
+
 ## Table of Contents
 
 1. [Overview & Problem Statement](#overview--problem-statement)
@@ -129,6 +139,8 @@ AI_PLATFORM_RAG/
 │   │   └── rag.py                 # Retrieval filtering, deduplication, grounding, LLM
 │   ├── config.py                  # Environment-driven configuration & logging setup
 │   └── main.py                    # FastAPI app entrypoint & GET /
+├── docs/
+│   └── demo.mp4                   # Live system demo video (1280x720, H.264)
 ├── tests/
 │   ├── test_api.py
 │   ├── test_chunker.py
